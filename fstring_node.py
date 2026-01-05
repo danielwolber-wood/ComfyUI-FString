@@ -41,4 +41,7 @@ class SimpleFStringNode:
 
         print(f"\n[DEBUG F-String]: {result}\n")
 
-        return (result,)
+        return {
+            "ui": {"text": [result]},
+            "result": (result,)
+        }
