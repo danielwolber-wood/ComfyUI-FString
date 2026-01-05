@@ -19,7 +19,7 @@ class SimpleFStringNode:
     RETURN_TYPES = ("STRING",)
     RETURN_NAMES = ("formatted_string",)
     FUNCTION = "format_inputs"
-    CATEGORY = "Learning/Text"
+    CATEGORY = "DLWW/Text"
 
     # We use **kwargs to catch all the dynamic inputs created in the UI
     def format_inputs(self, template, **kwargs):
