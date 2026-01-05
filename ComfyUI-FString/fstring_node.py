@@ -39,4 +39,6 @@ class SimpleFStringNode:
         except Exception as e:
             result = f"Error: {str(e)}"
 
+        print(f"\n[DEBUG F-String]: {result}\n")
+
         return (result,)
